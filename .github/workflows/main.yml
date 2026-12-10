@@ -41,7 +41,7 @@ jobs:
           java-version: 11
           distribution: 'zulu'
       - name: Set up Maven
-        uses: tradeshift/actions-setup-maven@v4.5
+        uses: tradeshift/actions-setup-maven@v4.6
         with:
           maven-version: 3.8.7
       - name: Configure maven
